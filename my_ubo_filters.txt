@@ -2895,3 +2895,12 @@ www.ndtv.com##.MSub-Bck_btn-lk
 ! Nov 7, 2026 https://www.pcgamer.com
 www.pcgamer.com##aside
 
+! Oct 2, 2026 https://worldfree4u.expert
+worldfree4u.expert##[href^="https://eo9viqvtjnmst.com/kdIU/0/1/ws95"]
+worldfree4u.expert##[href^="https://eadygos.com/go.php"]
+worldfree4u.expert###ffad-right
+
+! Oct 2, 2026 https://www.ndtv.com
+www.ndtv.com###taboola-mid-article-personalisation---entertainment
+www.ndtv.com###iz-optin-main-container
+
